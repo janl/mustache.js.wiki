@@ -3,3 +3,4 @@ h1. Who Uses Mustache.js
 * Twitter(!)
 * "Mustache Site":http://defunkt.github.com/mustache/
 * "pinkyurl":http://www.pinkyurl.com/
+* "www.couch.io":http://couch.io/
