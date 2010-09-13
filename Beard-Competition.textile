@@ -4,3 +4,4 @@ h1. Who Uses Mustache.js
 * "Mustache Site":http://defunkt.github.com/mustache/
 * "pinkyurl":http://www.pinkyurl.com/
 * "www.couch.io":http://couch.io/
+* "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
