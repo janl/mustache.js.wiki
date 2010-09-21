@@ -6,4 +6,3 @@ h1. Who Uses Mustache.js
 * "www.couch.io":http://couch.io/
 * "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
 * "Zendesk":http://zendesk.com
-* "Twitter":http://twitter.com/
