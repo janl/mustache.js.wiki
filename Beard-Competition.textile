@@ -3,6 +3,6 @@ h1. Who Uses Mustache.js
 * Twitter(!)
 * "Mustache Site":http://defunkt.github.com/mustache/
 * "pinkyurl":http://www.pinkyurl.com/
-* "www.couch.io":http://couch.io/
+* "www.couchone.com":http://couchone.com/
 * "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
 * "Zendesk":http://zendesk.com
