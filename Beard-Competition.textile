@@ -7,3 +7,4 @@ h1. Who Uses Mustache.js
 * "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
 * "Zendesk":http://zendesk.com
 * "WIN":http://github.com/mathgladiator/win
+* "Craft Cult":http://craftcult.com
