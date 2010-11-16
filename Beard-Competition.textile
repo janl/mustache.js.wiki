@@ -1,5 +1,6 @@
 h1. Who Uses Mustache.js
 
+* LinkedIn(!)
 * Twitter(!)
 * "Mustache Site":http://defunkt.github.com/mustache/
 * "pinkyurl":http://www.pinkyurl.com/
@@ -8,4 +9,3 @@ h1. Who Uses Mustache.js
 * "Zendesk":http://zendesk.com
 * "WIN":http://github.com/mathgladiator/win
 * "Craft Cult":http://craftcult.com
-* Unnamed LinkedIn project in development
