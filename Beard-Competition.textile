@@ -1,7 +1,7 @@
 h1. Who Uses Mustache.js
 
 * LinkedIn(!)
-* Twitter(!)
+* "Twitter":http://engineering.twitter.com/2010/09/tech-behind-new-twittercom.html
 * "Mustache Site":http://defunkt.github.com/mustache/
 * "pinkyurl":http://www.pinkyurl.com/
 * "www.couchone.com":http://couchone.com/
