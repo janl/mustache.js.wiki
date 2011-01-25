@@ -11,3 +11,4 @@ h1. Who Uses Mustache.js
 * "Craft Cult":http://craftcult.com
 * "Tourist Eye":http://www.touristeye.com
 * "URGE IO":http://urge.io
+* "Superhug":http://www.superhug.com/
