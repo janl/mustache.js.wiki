@@ -14,3 +14,4 @@ h1. Who Uses Mustache.js
 * "Superhug":http://www.superhug.com/
 * "Redman Mobile":http://www.redmantech.com/products/mobile
 * "Urtak":http://urtak.com
+* "Gignal":http://gignal.com
