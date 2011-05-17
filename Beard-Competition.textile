@@ -17,3 +17,4 @@ h1. Who Uses Mustache.js
 * "Gignal":http://gignal.com
 * "Pickatron":http://pickatron.com
 * "RealGravity":http://www.realgravity.com
+* "Unicodinator":http://unicodinator.com
