@@ -19,4 +19,4 @@ h1. Who Uses Mustache.js
 * "RealGravity":http://www.realgravity.com
 * "Unicodinator":http://unicodinator.com
 * "Webs.com":http://www.webs.com/
-* "Candy - Chats are not deady yet":http://amiadogroup.github.com/candy/
+* "Candy - Chats are not dead yet":http://amiadogroup.github.com/candy/
