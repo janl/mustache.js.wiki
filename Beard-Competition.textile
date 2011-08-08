@@ -20,4 +20,4 @@ h1. Who Uses Mustache.js
 * "Unicodinator":http://unicodinator.com
 * "Webs.com":http://www.webs.com/
 * "Candy - Chats are not dead yet":http://amiadogroup.github.com/candy/
-* "Mappening": http://www.mappening.me
+* "Mappening":http://www.mappening.me
