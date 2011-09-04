@@ -22,3 +22,4 @@ h1. Who Uses Mustache.js
 * "Candy - Chats are not dead yet":http://amiadogroup.github.com/candy/
 * "Mappening":http://www.mappening.me
 * "PicsCliq":http://www.picscliq.com/events?slug=eileenandmark
+* "Doodle":http://www.doodle.com
