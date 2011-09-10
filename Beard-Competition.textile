@@ -23,3 +23,4 @@ h1. Who Uses Mustache.js
 * "Mappening":http://www.mappening.me
 * "PicsCliq":http://www.picscliq.com/events?slug=eileenandmark
 * "Doodle":http://www.doodle.com
+* "LoOp":http://www.loop.pk
