@@ -25,3 +25,4 @@ h1. Who Uses Mustache.js
 * "Doodle":http://www.doodle.com
 * "LoOp":http://www.loop.pk
 * "Template Chrome Extension":https://chrome.google.com/webstore/detail/dcjnfaoifoefmnbhhlbppaebgnccfddf
+* "Favmonster":http://www.favmonster.com
