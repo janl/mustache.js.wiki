@@ -6,6 +6,7 @@ h1. Who Uses Mustache.js
 * "Deutsche Telekom":http://www.telekom.de/
 * "pinkyurl":http://www.pinkyurl.com/
 * "www.couchone.com":http://couchone.com/
+* "Touch Metric":http://touchmetric.com/
 * "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
 * "Zendesk":http://zendesk.com
 * "WIN":http://github.com/mathgladiator/win
