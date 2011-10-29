@@ -29,3 +29,4 @@ h1. Who Uses Mustache.js
 * "Template Chrome Extension":https://chrome.google.com/webstore/detail/dcjnfaoifoefmnbhhlbppaebgnccfddf
 * "Favmonster":http://www.favmonster.com
 * "MultiplayerChess.com":http://multiplayerchess.com
+* "Messagely":http://messagely.com
