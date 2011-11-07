@@ -30,3 +30,4 @@ h1. Who Uses Mustache.js
 * "Favmonster":http://www.favmonster.com
 * "MultiplayerChess.com":http://multiplayerchess.com
 * "Messagely":http://messagely.com
+* "decide.com":http://decide.com
