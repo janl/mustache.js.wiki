@@ -32,3 +32,4 @@ h1. Who Uses Mustache.js
 * "Messagely":http://messagely.com
 * "decide.com":http://decide.com
 * "Gignal":http://www.gignal.com/
+* "SheKnows":http://www.sheknows.com
