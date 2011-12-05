@@ -1,4 +1,4 @@
-# Purpose
+# Callouts
 The purpose of this document is to note any gotchas that might be encountered using mustache, and offer suggested workarounds.
 
 ## jQuery
