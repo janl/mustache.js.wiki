@@ -2,6 +2,7 @@ h1. Who Uses Mustache.js
 
 * LinkedIn(!)
 * "Twitter":http://engineering.twitter.com/2010/09/tech-behind-new-twittercom.html
+* "Airbnb":http://www.airbnb.com
 * "Mustache Site":http://defunkt.github.com/mustache/
 * "Deutsche Telekom":http://www.telekom.de/
 * "pinkyurl":http://www.pinkyurl.com/
