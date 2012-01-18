@@ -35,4 +35,4 @@ h1. Who Uses Mustache.js
 * "Gignal":http://www.gignal.com/
 * "SheKnows":http://www.sheknows.com
 * "OMGPOP":http://www.omgpop.com
-* "Gigalocal" :http://www.gigalocal.de
+* "Gigalocal":http://www.gigalocal.de
