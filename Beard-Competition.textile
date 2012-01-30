@@ -35,5 +35,5 @@ h1. Who Uses Mustache.js
 * "SheKnows":http://www.sheknows.com
 * "OMGPOP":http://www.omgpop.com
 * "Gigalocal":http://www.gigalocal.de
-* "News Site for the Portuguese Public Broadcaster (RTP)":http://www.rtp.pt/noticias
+* "RTP - Portuguese Public Broadcaster News Site":http://www.rtp.pt/noticias
  
