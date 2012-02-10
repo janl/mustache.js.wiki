@@ -1,5 +1,6 @@
 h1. Who Uses Mustache.js
 
+* "kWIQly":http://kwiqly.com
 * LinkedIn(!)
 * "Twitter":http://engineering.twitter.com/2010/09/tech-behind-new-twittercom.html
 * "Airbnb":http://www.airbnb.com
@@ -40,4 +41,3 @@ h1. Who Uses Mustache.js
 * "BBC iPlayer":http://www.bbc.co.uk/iplayer
 * "Instapartments":http://www.instapartments-sample.com/
 * "NinjaOnline":http://www.ninjaonline.nl
-* "kWIQly":http://kwiqly.com
