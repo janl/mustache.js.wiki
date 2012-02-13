@@ -41,3 +41,4 @@ h1. Who Uses Mustache.js
 * "BBC iPlayer":http://www.bbc.co.uk/iplayer
 * "Instapartments":http://www.instapartments-sample.com/
 * "NinjaOnline":http://www.ninjaonline.nl
+* "Blue Bay Travel":http://www.bluebaytravel.co.uk
