@@ -42,3 +42,5 @@ h1. Who Uses Mustache.js
 * "Instapartments":http://www.instapartments-sample.com/
 * "NinjaOnline":http://www.ninjaonline.nl
 * "Blue Bay Travel":http://www.bluebaytravel.co.uk
+* "Delicious China":http://mei.fm
+* "Rssminer":http://rssminer.net
