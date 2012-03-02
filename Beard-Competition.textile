@@ -44,3 +44,4 @@ h1. Who Uses Mustache.js
 * "Blue Bay Travel":http://www.bluebaytravel.co.uk
 * "Delicious China":http://mei.fm
 * "Rssminer":http://rssminer.net
+* "splitmytab":http://splitmytab.net
