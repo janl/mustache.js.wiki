@@ -46,3 +46,4 @@ h1. Who Uses Mustache.js
 * "Rssminer":http://rssminer.net
 * "splitmytab":http://splitmytab.net
 * "Radiate Media":http://radiatemedia.com
+* "LocalEdge":http://www.localedge.com
