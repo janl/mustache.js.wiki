@@ -47,3 +47,4 @@ h1. Who Uses Mustache.js
 * "splitmytab":http://splitmytab.net
 * "Radiate Media":http://radiatemedia.com
 * "LocalEdge":http://www.localedge.com
+* "CurdBee":http://curdbee.com
