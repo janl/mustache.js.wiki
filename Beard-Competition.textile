@@ -48,3 +48,4 @@ h1. Who Uses Mustache.js
 * "Radiate Media":http://radiatemedia.com
 * "LocalEdge":http://www.localedge.com
 * "CurdBee":http://curdbee.com
+* "appMode":http://appmo.de
