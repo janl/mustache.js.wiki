@@ -49,3 +49,4 @@ h1. Who Uses Mustache.js
 * "LocalEdge":http://www.localedge.com
 * "CurdBee":http://curdbee.com
 * "appMode":http://appmo.de
+* "Oversun Scalaxy":http://scalaxy.ru
