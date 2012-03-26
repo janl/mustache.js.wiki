@@ -50,3 +50,4 @@ h1. Who Uses Mustache.js
 * "CurdBee":http://curdbee.com
 * "appMode":http://appmo.de
 * "Oversun Scalaxy":http://scalaxy.ru
+* "Voteer":http://www.voteer.com
