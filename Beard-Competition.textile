@@ -2,7 +2,7 @@ h1. Who Uses Mustache.js
 
 * "kWIQly":http://kwiqly.com
 * LinkedIn(!)
-* "My Destination - Mobile App": http://m.mydestination.com
+* "My Destination - Mobile App":http://m.mydestination.com
 * "Twitter":http://engineering.twitter.com/2010/09/tech-behind-new-twittercom.html
 * "Airbnb":http://www.airbnb.com
 * "Mustache Site":http://defunkt.github.com/mustache/
