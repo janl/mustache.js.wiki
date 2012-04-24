@@ -40,7 +40,6 @@ h1. Who Uses Mustache.js
 * "RTP - Portuguese Public Broadcaster News Site":http://www.rtp.pt/noticias
 * "3voor12":http://www.3voor12.vpro.nl
 * "BBC iPlayer":http://www.bbc.co.uk/iplayer
-* "Betley Whitehorne":http://www.betleywhitehorne.com
 * "Instapartments":http://www.instapartments-sample.com/
 * "NinjaOnline":http://www.ninjaonline.nl
 * "Blue Bay Travel":http://www.bluebaytravel.co.uk
