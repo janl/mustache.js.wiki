@@ -1,5 +1,6 @@
 h1. Who Uses Mustache.js
 
+* "Kano Games":http://www.kanogames.com
 * "kWIQly":http://kwiqly.com
 * LinkedIn(!)
 * "My Destination":http://m.mydestination.com
