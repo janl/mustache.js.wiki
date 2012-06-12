@@ -56,3 +56,4 @@ h1. Who Uses Mustache.js
 * "Voteer":http://www.voteer.com
 * "Fluidinfo":http://fluidinfo.com
 * "Homlean":http://honglin.me
+* "Mashape":http://www.mashape.com
