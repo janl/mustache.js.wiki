@@ -59,3 +59,4 @@ h1. Who Uses Mustache.js
 * "Mashape":http://www.mashape.com
 * eBay, Inc.
 * "Retty - レッティ":http://retty.me
+* "Treehouse":http://teamtreehouse.com
