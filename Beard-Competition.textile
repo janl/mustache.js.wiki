@@ -60,3 +60,4 @@ h1. Who Uses Mustache.js
 * eBay, Inc.
 * "Retty - レッティ":http://retty.me
 * "Treehouse":http://teamtreehouse.com
+* "Skoodat":http://www.skoodat.com
