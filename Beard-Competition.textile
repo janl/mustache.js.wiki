@@ -63,3 +63,4 @@ h1. Who Uses Mustache.js
 * "Skoodat":http://www.skoodat.com
 * "MyScreenAds":http://www.myscreenads.com
 * "Clubdesign":http://www.clubdesign.at
+* "Webtrends' Design Lab":http://webtrends.com
