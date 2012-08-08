@@ -64,3 +64,4 @@ h1. Who Uses Mustache.js
 * "MyScreenAds":http://www.myscreenads.com
 * "Clubdesign":http://www.clubdesign.at
 * "Webtrends' Design Lab":http://webtrends.com
+* "Mongoose Metrics":http://www.mongoosemetrics.com
