@@ -1,5 +1,6 @@
 h1. Who Uses Mustache.js
 
+* "Kalood":http://kalood.com
 * "Yammer":http://www.yammer.com
 * "Kano Games":http://www.kanogames.com
 * "kWIQly":http://kwiqly.com
