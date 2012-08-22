@@ -2,7 +2,6 @@ h1. Who Uses Mustache.js
 
 * "Hall":https://hall.com
 * "Kalood":http://kalood.com
-* "Yammer":http://www.yammer.com
 * "Kano Games":http://www.kanogames.com
 * "kWIQly":http://kwiqly.com
 * LinkedIn(!)
@@ -55,6 +54,7 @@ h1. Who Uses Mustache.js
 * "CurdBee":http://curdbee.com
 * "appMode":http://appmo.de
 * "Oversun Scalaxy":http://scalaxy.ru
+* "Yammer":http://www.yammer.com
 * "Voteer":http://www.voteer.com
 * "Fluidinfo":http://fluidinfo.com
 * "Homlean":http://honglin.me
