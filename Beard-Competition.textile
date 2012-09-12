@@ -69,3 +69,4 @@ h1. Who Uses Mustache.js
 * "Mongoose Metrics":http://www.mongoosemetrics.com
 * "eBinder":https://ebinder.dk
 * "Colliers International":http://www.colliers.com
+* "Synegen":http://www.synegen.com
