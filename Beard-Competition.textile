@@ -70,3 +70,4 @@ h1. Who Uses Mustache.js
 * "eBinder":https://ebinder.dk
 * "Colliers International":http://www.colliers.com
 * "Synegen":http://www.synegen.com
+* "Vanilla Forums":http://www.vanillaforums.com
