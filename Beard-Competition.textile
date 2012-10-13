@@ -72,3 +72,4 @@ h1. Who Uses Mustache.js
 * "Synegen":http://www.synegen.com
 * "Vanilla Forums":http://www.vanillaforums.com
 * "Oncall Interactive":http://www.Oncallinteractive.com
+* "BarackObama.com":http://www.barackobama.com
