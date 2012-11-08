@@ -74,3 +74,4 @@ h1. Who Uses Mustache.js
 * "Oncall Interactive":http://www.Oncallinteractive.com
 * "BarackObama.com":http://www.barackobama.com
 * "Katalus":http://www.peerintel.com
+* "PolkaSpots Supafly Wi-Fi":http://www.polkaspots.com
