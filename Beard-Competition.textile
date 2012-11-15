@@ -75,3 +75,4 @@ h1. Who Uses Mustache.js
 * "BarackObama.com":http://www.barackobama.com
 * "Katalus":http://www.peerintel.com
 * "PolkaSpots Supafly Wi-Fi":http://www.polkaspots.com
+* "Rover.com":http://www.rover.com/
