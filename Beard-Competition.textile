@@ -79,3 +79,5 @@ h1. Who Uses Mustache.js
 * "Rover.com":http://www.rover.com/
 * "Around The World":http://aroundtheworldgame.com/
 * "Bilende":http://www.bilende.com
+* "Pykler":http://github.com/pykler
+* "LeadSift":http://leadsift.com
