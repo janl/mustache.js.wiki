@@ -81,3 +81,4 @@ h1. Who Uses Mustache.js
 * "Bilende":http://www.bilende.com
 * "Pykler":http://github.com/pykler
 * "LeadSift":http://leadsift.com
+* "Atheni":http://www.atheni.com
