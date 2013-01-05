@@ -82,3 +82,4 @@ h1. Who Uses Mustache.js
 * "Pykler":http://github.com/pykler
 * "LeadSift":http://leadsift.com
 * "Atheni":http://www.atheni.com
+* "Vinit":http://twitter.com/vinitcool76
