@@ -84,4 +84,4 @@ h1. Who Uses Mustache.js
 * "Atheni":http://www.atheni.com
 * "Vinit":http://twitter.com/vinitcool76
 * "Web Performance Management":http://www.neustar.biz/enterprise/web-performance
-* "mobject"
+* "mobject@gmail.com"
