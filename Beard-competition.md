@@ -12,4 +12,4 @@ Below is a list of companies and applications using Mustache.js in production.
 
 ## Apple
 * _Company:_ [[http://apple.com/]]
-* _Description:_ [Apple](http://apple.com/) use mustache.js as little template engine for some interactive futures like web site search menu in [select an iPhone 5](http://store.apple.com/us/buy/home/shop_iphone/family/iphone5?product=MD294LL/A) page.
+* _Description:_ [Apple](http://apple.com/) use mustache.js as little template engine for some interactive futures like web site search menu in [select an iPhone 5](http://store.apple.com/us/buy/home/shop_iphone/family/iphone5?product=MD294LL/A) page.  They also use it for the main rendering engine in several of their internal websites for Marketing Communications.
