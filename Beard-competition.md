@@ -17,4 +17,8 @@ Below is a list of companies and applications using Mustache.js in production.
 ## Pattern Lab - Node
 * _Application:_ [[https://github.com/midnightspecial/patternlab-node]]
 * _Company:_ [[https://github.com/midnightspecial]]
-* _Description:_ Midnight Special uses uses mustache.js for the node port of [Pattern Lab](http://pattern-lab.info/), a collection of tools to help create and maintain [atomic design](http://bradfrostweb.com/blog/post/atomic-web-design/) systems.
+* _Description:_ Midnight Special uses mustache.js for the node port of [Pattern Lab](http://pattern-lab.info/), a collection of tools to help create and maintain [atomic design](http://bradfrostweb.com/blog/post/atomic-web-design/) systems.
+
+## MotivAgent - Gamification for Call Centres
+* _Company:_ [[http://www.motivagent.net]]
+* _Description:_ MotivAgent uses mustache.js for the Gamification platform. MotivAgent is a cloud-based gamification platform that enables call centres to improve employee performance through game-based motivation, recognition, reward and healthy competition.
