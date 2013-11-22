@@ -26,5 +26,5 @@ Below is a list of companies and applications using Mustache.js in production.
 ## Appacitive - Making app development simple
 * _Application:_ [[https://portal.appacitive.com]] 
 * _Company:_ [[http://www.appacitive.com]]
-* _Description:_ [Appacitive](http://www.appacitive.com) uses mustache.js (with [backbone.js](http://backbonejs.org)) on their [Portal](https://portal.appacitive.com) as a template engine. [Appacitive](http://www.appacitive.com) is a visual backend as a service which lets you create your backend infrastructure by just drawing your data model. No need to worry about servers, databases, underlying technologies etc. 
+* _Description:_ [Appacitive](http://www.appacitive.com) uses mustache.js (with [backbone.js](http://backbonejs.org)) on their [Portal](https://portal.appacitive.com) as a template engine. [Appacitive](http://www.appacitive.com) is a visual Backend as a Service platform which lets you create your backend infrastructure by just drawing your data model. No need to worry about servers, databases, underlying technologies etc. 
 Now you can just focus on building your mobile or web app, let us worry about everything else.
