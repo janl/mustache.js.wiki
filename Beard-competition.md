@@ -33,3 +33,8 @@ Now you can just focus on building your mobile or web app, let us worry about ev
 * _Application:_ [[http://swimsuit.si.com/swimsuit]] 
 * _Company:_ [[http://www.si.com]]
 * _Description:_ [SI](http://www.si.com) uses mustache.js (with [Packery](http://http://packery.metafizzy.co/) on their [Swimsuit 2014](http://swimsuit.si.com/swimsuit) as a template engine. 
+
+## Connecto
+* _Application:_ [[http://www.connecto.io]] 
+* _Company:_ [Connecto](http://www.connecto.io)
+* _Description:_ [Connecto](http://www.connecto.io) uses mustache.js templates as themes for their popups. Anyone can submit an arbitrary HTML design and use that as a injected popup on their site.
