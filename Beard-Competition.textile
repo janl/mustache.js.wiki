@@ -15,7 +15,7 @@ h1. Who Uses Mustache.js
 * "pinkyurl":http://www.pinkyurl.com/
 * "Touch Metric":http://touchmetric.com/
 * "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
-* "Firespring" http://www.firespring.org/
+* "Firespring":http://www.firespring.org/
 * "Zendesk":http://zendesk.com
 * "WIN":http://github.com/mathgladiator/win
 * "Craft Cult":http://craftcult.com
