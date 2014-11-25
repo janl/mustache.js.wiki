@@ -90,4 +90,5 @@ h1. Who Uses Mustache.js
 * "TruTac":http://www.trutac.co.uk
 * "Clustox":http://www.clustox.com/
 * "Nixie":http://www.nixieagency.com/
+* "Oracle":http://www.oracle.com/
 * "Blah Command Line Tool":http://ionicabizau.net/blog/13-introducing-blah-command-line-tool
