@@ -93,5 +93,5 @@ h1. Who Uses Mustache.js
 * "Nixie":http://www.nixieagency.com/
 * "Oracle":http://www.oracle.com/
 * "Blah Command Line Tool":http://ionicabizau.net/blog/13-introducing-blah-command-line-tool
-* "Specialized Bicycle Components": http://www.specialized.com
+* "Specialized Bicycle Components":http://www.specialized.com
 * "Deccan Chronicle (Beta)":http://deccanchronicle.com
