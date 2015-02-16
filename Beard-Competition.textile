@@ -95,3 +95,4 @@ h1. Who Uses Mustache.js
 * "Blah Command Line Tool":http://ionicabizau.net/blog/13-introducing-blah-command-line-tool
 * "Specialized Bicycle Components":http://www.specialized.com
 * "Deccan Chronicle (Beta)":http://deccanchronicle.com
+* "EV Connect":http://evconnect.com
