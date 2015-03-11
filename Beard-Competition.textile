@@ -96,3 +96,4 @@ h1. Who Uses Mustache.js
 * "Specialized Bicycle Components":http://www.specialized.com
 * "Deccan Chronicle (Beta)":http://deccanchronicle.com
 * "EV Connect":http://evconnect.com
+* "Hackers Tribe":http://www.hackerstribe.com
