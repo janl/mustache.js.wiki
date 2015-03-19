@@ -97,4 +97,4 @@ h1. Who Uses Mustache.js
 * "Deccan Chronicle (Beta)":http://deccanchronicle.com
 * "EV Connect":http://evconnect.com
 * "Hackers Tribe":http://www.hackerstribe.com
-* "Stime" : Intranet Site
+* Stime : Intranet Site
