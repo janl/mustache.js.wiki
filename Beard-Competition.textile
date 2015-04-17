@@ -1,10 +1,10 @@
-h1. Engineering posts about companies that use Mustache.js
+h2. Engineering posts about companies that use Mustache.js
 * "LinkedIn":https://engineering.linkedin.com/frontend/client-side-templating-throwdown-mustache-handlebars-dustjs-and-more
 * "Twitter":http://engineering.twitter.com/2010/09/tech-behind-new-twittercom.html
 * "Airbnb":http://nerds.airbnb.com/weve-launched-our-first-nodejs-app-to-product/
 * "Ebay/PayPal":https://www.paypal-engineering.com/2014/01/28/dust-is-eloquent-the-logic-wars/
 
-h1. Other companies & websites that use Mustache.js
+h2. Other companies & websites that use Mustache.js
 
 * "3voor12":http://www.3voor12.vpro.nl
 * "4N":http://4nparis.com
