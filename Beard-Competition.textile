@@ -1,8 +1,8 @@
 h1. Engineering posts about companies that use Mustache.js
-* "LinkedIn": https://engineering.linkedin.com/frontend/client-side-templating-throwdown-mustache-handlebars-dustjs-and-more
-* "Twitter": http://engineering.twitter.com/2010/09/tech-behind-new-twittercom.html
-* "Airbnb": http://nerds.airbnb.com/weve-launched-our-first-nodejs-app-to-product/
-* "Ebay/PayPal": https://www.paypal-engineering.com/2014/01/28/dust-is-eloquent-the-logic-wars/
+* "LinkedIn":https://engineering.linkedin.com/frontend/client-side-templating-throwdown-mustache-handlebars-dustjs-and-more
+* "Twitter":http://engineering.twitter.com/2010/09/tech-behind-new-twittercom.html
+* "Airbnb":http://nerds.airbnb.com/weve-launched-our-first-nodejs-app-to-product/
+* "Ebay/PayPal":https://www.paypal-engineering.com/2014/01/28/dust-is-eloquent-the-logic-wars/
 
 h1. Other companies & websites that use Mustache.js
 
@@ -89,7 +89,7 @@ h1. Other companies & websites that use Mustache.js
 * "Voteer":http://www.voteer.com
 * "WIN":http://github.com/mathgladiator/win
 * "Web Performance Management":http://www.neustar.biz/enterprise/web-performance
-* "Web Profits": http://www.webprofits.com.au
+* "Web Profits":http://www.webprofits.com.au
 * "Webs.com":http://www.webs.com/
 * "Webtrends' Design Lab":http://webtrends.com
 * "Yammer":http://www.yammer.com
