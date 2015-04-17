@@ -9,11 +9,12 @@ h2. Other companies & websites that use Mustache.js
 * "3voor12":http://www.3voor12.vpro.nl
 * "4N":http://4nparis.com
 * "Airbnb":http://www.airbnb.com
+* "appMode":http://appmo.de
 * "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
 * "Around The World":http://aroundtheworldgame.com/
 * "Atheni":http://www.atheni.com
-* "BBC iPlayer":http://www.bbc.co.uk/iplayer
 * "BarackObama.com":http://www.barackobama.com
+* "BBC iPlayer":http://www.bbc.co.uk/iplayer
 * "Bilende":http://www.bilende.com
 * "Blah Command Line Tool":http://ionicabizau.net/blog/13-introducing-blah-command-line-tool
 * "Blue Bay Travel":http://www.bluebaytravel.co.uk
@@ -25,9 +26,12 @@ h2. Other companies & websites that use Mustache.js
 * "Craft Cult":http://craftcult.com
 * "CurdBee":http://curdbee.com
 * "Deccan Chronicle (Beta)":http://deccanchronicle.com
+* "decide.com":http://decide.com
 * "Delicious China":http://mei.fm
 * "Deutsche Telekom":http://www.telekom.de/
 * "Doodle":http://www.doodle.com
+* "eBay, Inc.":http://www.ebay.com
+* "eBinder":https://ebinder.dk
 * "EV Connect":http://evconnect.com
 * "Favmonster":http://www.favmonster.com
 * "Firespring":http://www.firespring.org/
@@ -42,9 +46,10 @@ h2. Other companies & websites that use Mustache.js
 * "Kalood":http://kalood.com
 * "Kano Games":http://www.kanogames.com
 * "Katalus":http://www.peerintel.com
+* "kWIQly":http://kwiqly.com
 * "LeadSift":http://leadsift.com
-* "LoOp":http://www.loop.pk
 * "LocalEdge":http://www.localedge.com
+* "LoOp":http://www.loop.pk
 * "Mappening":http://www.mappening.me
 * "Mashape":http://www.mashape.com
 * "Messagely":http://messagely.com
@@ -61,19 +66,21 @@ h2. Other companies & websites that use Mustache.js
 * "Oversun Scalaxy":http://scalaxy.ru
 * "Pickatron":http://pickatron.com
 * "PicsCliq":http://www.picscliq.com/events?slug=eileenandmark
+* "pinkyurl":http://www.pinkyurl.com/
 * "PolkaSpots Supafly Wi-Fi":http://www.polkaspots.com
 * "Pykler":http://github.com/pykler
-* "RTP - Portuguese Public Broadcaster News Site":http://www.rtp.pt/noticias
 * "Radiate Media":http://radiatemedia.com
 * "RealGravity":http://www.realgravity.com
 * "Redman Mobile":http://www.redmantech.com/products/mobile
 * "Retty - レッティ":http://retty.me
 * "Rover.com":http://www.rover.com/
 * "Rssminer":http://rssminer.net
+* "RTP - Portuguese Public Broadcaster News Site":http://www.rtp.pt/noticias
 * "Sellside":http://www.sellside.com
 * "SheKnows":http://www.sheknows.com
 * "Skoodat":http://www.skoodat.com
 * "Specialized Bicycle Components":http://www.specialized.com
+* "splitmytab":http://splitmytab.net
 * "Superhug":http://www.superhug.com/
 * "Synegen":http://www.synegen.com
 * "Template Chrome Extension":https://chrome.google.com/webstore/detail/dcjnfaoifoefmnbhhlbppaebgnccfddf
@@ -81,24 +88,17 @@ h2. Other companies & websites that use Mustache.js
 * "Tourist Eye":http://www.touristeye.com
 * "Treehouse":http://teamtreehouse.com
 * "TruTac":http://www.trutac.co.uk
-* "URGE IO":http://urge.io
 * "Unicodinator":http://unicodinator.com
+* "URGE IO":http://urge.io
 * "Urtak":http://urtak.com
 * "Vanilla Forums":http://www.vanillaforums.com
 * "Vinit":http://twitter.com/vinitcool76
 * "Voteer":http://www.voteer.com
-* "WIN":http://github.com/mathgladiator/win
 * "Web Performance Management":http://www.neustar.biz/enterprise/web-performance
 * "Web Profits":http://www.webprofits.com.au
 * "Webs.com":http://www.webs.com/
 * "Webtrends' Design Lab":http://webtrends.com
+* "WIN":http://github.com/mathgladiator/win
 * "Yammer":http://www.yammer.com
 * "Yik Yak":https://yikyakapp.com
 * "Zendesk":http://zendesk.com
-* "appMode":http://appmo.de
-* "decide.com":http://decide.com
-* "eBay, Inc.": http://www.ebay.com
-* "eBinder":https://ebinder.dk
-* "kWIQly":http://kwiqly.com
-* "pinkyurl":http://www.pinkyurl.com/
-* "splitmytab":http://splitmytab.net
