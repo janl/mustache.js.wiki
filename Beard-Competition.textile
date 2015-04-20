@@ -1,6 +1,6 @@
 h2. Engineering posts about companies that use Mustache.js
 * "LinkedIn":https://engineering.linkedin.com/frontend/client-side-templating-throwdown-mustache-handlebars-dustjs-and-more
-* "Twitter":http://engineering.twitter.com/2010/09/tech-behind-new-twittercom.html
+* "Twitter":https://blog.twitter.com/2010/tech-behind-new-twittercom
 * "Airbnb":http://nerds.airbnb.com/weve-launched-our-first-nodejs-app-to-product/
 * "Ebay/PayPal":https://www.paypal-engineering.com/2014/01/28/dust-is-eloquent-the-logic-wars/
 
