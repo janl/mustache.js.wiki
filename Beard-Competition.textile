@@ -22,6 +22,7 @@ h2. Other companies & websites that use Mustache.js
 * "Clubdesign":http://www.clubdesign.at
 * "Clustox":http://www.clustox.com/
 * "Codelovers Vietnam":http://codelovers.vn
+* "Codession Technologies":http://www.codesssion.com
 * "Colliers International":http://www.colliers.com
 * "Craft Cult":http://craftcult.com
 * "CurdBee":http://curdbee.com
