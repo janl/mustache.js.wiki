@@ -103,3 +103,4 @@ h2. Other companies & websites that use Mustache.js
 * "Yammer":http://www.yammer.com
 * "Yik Yak":https://yikyakapp.com
 * "Zendesk":http://zendesk.com
+* "Bestprices":http://bestprices.ng
