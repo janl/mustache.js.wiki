@@ -82,6 +82,7 @@ h2. Other companies & websites that use Mustache.js
 * "Skoodat":http://www.skoodat.com
 * "Specialized Bicycle Components":http://www.specialized.com
 * "splitmytab":http://splitmytab.net
+* "StarNow":http://www.starnow.com/
 * "Superhug":http://www.superhug.com/
 * "Synegen":http://www.synegen.com
 * "Template Chrome Extension":https://chrome.google.com/webstore/detail/dcjnfaoifoefmnbhhlbppaebgnccfddf
