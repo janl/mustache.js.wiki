@@ -69,6 +69,7 @@ h2. Other companies & websites that use Mustache.js
 * "PicsCliq":http://www.picscliq.com/events?slug=eileenandmark
 * "pinkyurl":http://www.pinkyurl.com/
 * "PolkaSpots Supafly Wi-Fi":http://www.polkaspots.com
+* "prose":http://proseditor.com
 * "Pykler":http://github.com/pykler
 * "Radiate Media":http://radiatemedia.com
 * "RealGravity":http://www.realgravity.com
