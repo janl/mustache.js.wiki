@@ -100,6 +100,7 @@ h2. Other companies & websites that use Mustache.js
 * "Voteer":http://www.voteer.com
 * "Web Performance Management":http://www.neustar.biz/enterprise/web-performance
 * "Web Profits":http://www.webprofits.com.au
+* "webpopular.net":http://webpopular.net
 * "Webs.com":http://www.webs.com/
 * "Webtrends' Design Lab":http://webtrends.com
 * "WIN":http://github.com/mathgladiator/win
