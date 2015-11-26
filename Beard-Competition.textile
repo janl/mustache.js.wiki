@@ -111,3 +111,5 @@ h2. Other companies & websites that use Mustache.js
 * "Zendesk":http://zendesk.com
 * "Bestprices":http://bestprices.ng
 * "itiraf.com":http://itiraf.com
+* "DirectCode":http://directcode.eu
+* "JavaScript and HTML5 tutorials":http://javascript-html5-tutorial.com
