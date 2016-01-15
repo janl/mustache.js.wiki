@@ -19,6 +19,7 @@ h2. Other companies & websites that use Mustache.js
 * "Bilende":http://www.bilende.com
 * "Blah Command Line Tool":http://ionicabizau.net/blog/13-introducing-blah-command-line-tool
 * "Blue Bay Travel":http://www.bluebaytravel.co.uk
+* "Buzzfeed":http://www.buzzfeed.com
 * "Candy - Chats are not dead yet":http://amiadogroup.github.com/candy/
 * "Clubdesign":http://www.clubdesign.at
 * "Clustox":http://www.clustox.com/
