@@ -65,6 +65,7 @@ h2. Other companies & websites that use Mustache.js
 * "Nixie":http://www.nixieagency.com/
 * "OMGPOP":http://www.omgpop.com
 * "Oncall Interactive":http://www.Oncallinteractive.com
+* "Onthehouse":http://onthehouse.com.au 
 * "Oracle":http://www.oracle.com/
 * "Oversun Scalaxy":http://scalaxy.ru
 * "Pickatron":http://pickatron.com
