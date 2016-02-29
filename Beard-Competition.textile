@@ -75,6 +75,7 @@ h2. Other companies & websites that use Mustache.js
 * "prose":http://proseditor.com
 * "Pykler":http://github.com/pykler
 * "Radiate Media":http://radiatemedia.com
+* "RankWise":https://www.rankwise.net
 * "RealGravity":http://www.realgravity.com
 * "Redman Mobile":http://www.redmantech.com/products/mobile
 * "Retty - レッティ":http://retty.me
