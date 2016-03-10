@@ -117,3 +117,4 @@ h2. Other companies & websites that use Mustache.js
 * "DirectCode":http://directcode.eu
 * "JavaScript and HTML5 tutorials":http://javascript-html5-tutorial.com
 * "Flexilivre.com":https://www.flexilivre.com
+* "Journalister.co":https://journalister.co
