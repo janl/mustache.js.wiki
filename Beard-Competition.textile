@@ -9,7 +9,6 @@ h2. Other companies & websites that use Mustache.js
 * "Casualino":http://casualino.com/
 * "3voor12":http://www.3voor12.vpro.nl
 * "4N":http://4nparis.com
-* "Airbnb":http://www.airbnb.com
 * "appMode":http://appmo.de
 * "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
 * "Around The World":http://aroundtheworldgame.com/
