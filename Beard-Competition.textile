@@ -91,6 +91,7 @@ h2. Other companies & websites that use Mustache.js
 * "Superhug":http://www.superhug.com/
 * "Synegen":http://www.synegen.com
 * "Template Chrome Extension":https://chrome.google.com/webstore/detail/dcjnfaoifoefmnbhhlbppaebgnccfddf
+* "The World Weekly Media Ltd":http://www.theworldweekly.com
 * "Touch Metric":http://touchmetric.com/
 * "Tourist Eye":http://www.touristeye.com
 * "Treehouse":http://teamtreehouse.com
