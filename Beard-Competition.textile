@@ -52,6 +52,7 @@ h2. Other companies & websites that use Mustache.js
 * "LeadSift":http://leadsift.com
 * "LocalEdge":http://www.localedge.com
 * "LoOp":http://www.loop.pk
+* "MadKudu":http://www.madkudu.com
 * "Mappening":http://www.mappening.me
 * "Mashape":http://www.mashape.com
 * "Messagely":http://messagely.com
