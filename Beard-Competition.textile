@@ -102,6 +102,7 @@ h2. Other companies & websites that use Mustache.js
 * "Vanilla Forums":http://www.vanillaforums.com
 * "Vinit":http://twitter.com/vinitcool76
 * "Voteer":http://www.voteer.com
+* "We Are Sweet":http://www.wearesweet.co.uk
 * "Web Performance Management":http://www.neustar.biz/enterprise/web-performance
 * "Web Profits":http://www.webprofits.com.au
 * "webpopular.net":http://webpopular.net
