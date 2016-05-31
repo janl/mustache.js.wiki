@@ -113,6 +113,7 @@ h2. Other companies & websites that use Mustache.js
 * "Wolfram Research":http://www.wolfram.com
 * "Yammer":http://www.yammer.com
 * "Yik Yak":https://yikyakapp.com
+* "Your Fight Site":http://www.yourfightsite.com
 * "Zendesk":http://zendesk.com
 * "Bestprices":http://bestprices.ng
 * "itiraf.com":http://itiraf.com
