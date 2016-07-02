@@ -123,3 +123,4 @@ h2. Other companies & websites that use Mustache.js
 * "Business consulting in Estonia":http://e-business.ee
 * "Journalister.co":https://journalister.co
 * "15min":http://15min.lt
+* "MasterRebater":https://www.masterrebater.com
