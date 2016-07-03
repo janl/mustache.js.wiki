@@ -16,6 +16,7 @@ h2. Other companies & websites that use Mustache.js
 * "BarackObama.com":http://www.barackobama.com
 * "BBC iPlayer":http://www.bbc.co.uk/iplayer
 * "Bilende":http://www.bilende.com
+* "BITAG":http://www.bitag.de
 * "Blah Command Line Tool":http://ionicabizau.net/blog/13-introducing-blah-command-line-tool
 * "Blue Bay Travel":http://www.bluebaytravel.co.uk
 * "Buzzfeed":http://www.buzzfeed.com
