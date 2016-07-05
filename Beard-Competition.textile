@@ -125,3 +125,4 @@ h2. Other companies & websites that use Mustache.js
 * "Journalister.co":https://journalister.co
 * "15min":http://15min.lt
 * "MasterRebater":https://www.masterrebater.com
+* "Enix":https://enixsoft.sg
