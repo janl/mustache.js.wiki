@@ -10,6 +10,7 @@ h2. Other companies & websites that use Mustache.js
 * "3voor12":http://www.3voor12.vpro.nl
 * "4N":http://4nparis.com
 * "appMode":http://appmo.de
+* "appacitive":http://www.appacitive.com
 * "Blue Trail Software":https://www.bluetrailsoft.com
 * "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
 * "Around The World":http://aroundtheworldgame.com/
