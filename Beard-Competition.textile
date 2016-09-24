@@ -132,3 +132,4 @@ h2. Other companies & websites that use Mustache.js
 * "MasterRebater":https://www.masterrebater.com
 * "Enix":https://enixsoft.sg
 * "Planet Wide City":http://planetwidecity.com
+* "Flanp":http://flanp.com
