@@ -38,6 +38,7 @@ h2. Other companies & websites that use Mustache.js
 * "Doodle":http://www.doodle.com
 * "eBay, Inc.":http://www.ebay.com
 * "eBinder":https://ebinder.dk
+* "Enonic XP":https://enonic.com
 * "EV Connect":http://evconnect.com
 * "Favmonster":http://www.favmonster.com
 * "Firespring":http://www.firespring.org/
@@ -78,6 +79,7 @@ h2. Other companies & websites that use Mustache.js
 * "pinkyurl":http://www.pinkyurl.com/
 * "PolkaSpots Supafly Wi-Fi":http://www.polkaspots.com
 * "prose":http://proseditor.com
+* "PurpleJS":http://purplejs.io
 * "Pykler":http://github.com/pykler
 * "Radiate Media":http://radiatemedia.com
 * "RankWise":https://www.rankwise.net
