@@ -93,6 +93,7 @@ h2. Other companies & websites that use Mustache.js
 * "Sellside":http://www.sellside.com
 * "SheKnows":http://www.sheknows.com
 * "Skoodat":http://www.skoodat.com
+* "Skuid":https://www.skuid.com/
 * "Specialized Bicycle Components":http://www.specialized.com
 * "splitmytab":http://splitmytab.net
 * "StarNow":http://www.starnow.com/
