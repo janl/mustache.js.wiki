@@ -62,6 +62,7 @@ h2. Other companies & websites that use Mustache.js
 * "Mashape":http://www.mashape.com
 * "Messagely":http://messagely.com
 * "Mongoose Metrics":http://www.mongoosemetrics.com
+* "Moodle":https://moodle.org/
 * "MultiplayerChess.com":http://multiplayerchess.com
 * "Mustache Site":http://defunkt.github.com/mustache/
 * "My Destination":http://m.mydestination.com
