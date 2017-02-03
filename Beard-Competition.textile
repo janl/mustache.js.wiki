@@ -48,6 +48,7 @@ h2. Other companies & websites that use Mustache.js
 * "Gignal":http://www.gignal.com/
 * "Hackers Tribe":http://www.hackerstribe.com
 * "Hall":https://hall.com
+* "Homedepot":http://homedepot.com
 * "Homlean":http://honglin.me
 * "Instapartments":http://www.instapartments-sample.com/
 * "Kalood":http://kalood.com
