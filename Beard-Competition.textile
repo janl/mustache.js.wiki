@@ -31,6 +31,7 @@ h2. Other companies & websites that use Mustache.js
 * "Colliers International":http://www.colliers.com
 * "Craft Cult":http://craftcult.com
 * "CurdBee":http://curdbee.com
+* "d-mind":http://d-mind.de
 * "Deccan Chronicle (Beta)":http://deccanchronicle.com
 * "decide.com":http://decide.com
 * "Delicious China":http://mei.fm
