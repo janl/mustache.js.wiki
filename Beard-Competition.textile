@@ -52,6 +52,7 @@ h2. Other companies & websites that use Mustache.js
 * "Homedepot":http://homedepot.com
 * "Homlean":http://honglin.me
 * "Instapartments":http://www.instapartments-sample.com/
+* "Jitbit":https://www.jitbit.com/
 * "Kalood":http://kalood.com
 * "Kano Games":http://www.kanogames.com
 * "Katalus":http://www.peerintel.com
