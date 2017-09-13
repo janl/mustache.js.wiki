@@ -57,6 +57,7 @@ h2. Other companies & websites that use Mustache.js
 * "Kano Games":http://www.kanogames.com
 * "Katalus":http://www.peerintel.com
 * "Kujo Yardwear":https://www.kujoyardwear.com
+* "Kuwanda":https://www.kuwanda.com
 * "kWIQly":http://kwiqly.com
 * "LeadSift":http://leadsift.com
 * "LocalEdge":http://www.localedge.com
