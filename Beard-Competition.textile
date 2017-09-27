@@ -42,16 +42,17 @@ h2. Other companies & websites that use Mustache.js
 * "Enonic XP":https://enonic.com
 * "EV Connect":http://evconnect.com
 * "Favmonster":http://www.favmonster.com
-* "Firespring":http://www.firespring.org/
+* "Firespring":http://www.firespring.org
 * "Fluidinfo":http://fluidinfo.com
 * "Gigalocal":http://www.gigalocal.de
 * "Gignal":http://gignal.com
-* "Gignal":http://www.gignal.com/
+* "Gignal":http://www.gignal.com
+* "GS Cloud Inc.":https://gscloud.cz
 * "Hackers Tribe":http://www.hackerstribe.com
 * "Hall":https://hall.com
 * "Homedepot":http://homedepot.com
 * "Homlean":http://honglin.me
-* "Instapartments":http://www.instapartments-sample.com/
+* "Instapartments":http://www.instapartments-sample.com
 * "Jitbit":https://www.jitbit.com/
 * "Kalood":http://kalood.com
 * "Kano Games":http://www.kanogames.com
