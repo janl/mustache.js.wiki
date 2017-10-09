@@ -145,3 +145,4 @@ h2. Other companies & websites that use Mustache.js
 * "Planet Wide City":http://planetwidecity.com
 * "Flanp":http://flanp.com
 * "Stronium":https://www.stronium.com/
+* "IRISnet":http://www.irisnet.brussels/
