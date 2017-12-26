@@ -148,3 +148,4 @@ h2. Other companies & websites that use Mustache.js
 * "Flanp":http://flanp.com
 * "Stronium":https://www.stronium.com/
 * "IRISnet":http://www.irisnet.brussels/
+* "Elyios":https://elyios.com
