@@ -12,7 +12,6 @@ h2. Other companies & websites that use Mustache.js
 * "Aplyca":http://www.aplyca.com
 * "appMode":http://appmo.de
 * "appacitive":http://www.appacitive.com
-* "Blue Trail Software":https://www.bluetrailsoft.com
 * "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
 * "Around The World":http://aroundtheworldgame.com/
 * "Atheni":http://www.atheni.com
@@ -23,6 +22,8 @@ h2. Other companies & websites that use Mustache.js
 * "Blah Command Line Tool":http://ionicabizau.net/blog/13-introducing-blah-command-line-tool
 * "Blue Bay Travel":http://www.bluebaytravel.co.uk
 * "BlueConic":https://www.blueconic.com
+* "Blue Trail Software":https://www.bluetrailsoft.com
+* "Bold Motive Group":http://boldmotive.org
 * "Buzzfeed":http://www.buzzfeed.com
 * "Candy - Chats are not dead yet":http://amiadogroup.github.com/candy/
 * "Clubdesign":http://www.clubdesign.at
