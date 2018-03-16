@@ -77,7 +77,6 @@ h2. Other companies & websites that use Mustache.js
 * "MyScreenAds":http://www.myscreenads.com
 * "NinjaOnline":http://www.ninjaonline.nl
 * "Nixie":http://www.nixieagency.com/
-* "Tenatek":https://tenatek.com
 * "The Office of Kristian Bjornard (OOKB)":http://www.ookb.co/
 * "OMGPOP":http://www.omgpop.com
 * "Oncall Interactive":http://www.Oncallinteractive.com
@@ -111,6 +110,7 @@ h2. Other companies & websites that use Mustache.js
 * "Superhug":http://www.superhug.com/
 * "Synegen":http://www.synegen.com
 * "Template Chrome Extension":https://chrome.google.com/webstore/detail/dcjnfaoifoefmnbhhlbppaebgnccfddf
+* "Tenatek":https://tenatek.com
 * "The World Weekly Media Ltd":http://www.theworldweekly.com
 * "thedatabank, gbc.":https://www.thedatabank.com/
 * "Touch Metric":http://touchmetric.com/
