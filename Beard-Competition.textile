@@ -26,6 +26,7 @@ h2. Other companies & websites that use Mustache.js
 * "Bold Motive Group":http://boldmotive.org
 * "Buzzfeed":http://www.buzzfeed.com
 * "Candy - Chats are not dead yet":http://amiadogroup.github.com/candy/
+* "Centerfold":https://www.centerfold.gallery
 * "Clubdesign":http://www.clubdesign.at
 * "Clustox":http://www.clustox.com/
 * "Codelovers Vietnam":http://codelovers.vn
