@@ -47,6 +47,7 @@ h2. Other companies & websites that use Mustache.js
 * "Favmonster":http://www.favmonster.com
 * "Firespring":http://www.firespring.org
 * "Fluidinfo":http://fluidinfo.com
+* "Genesys":http://www.genesys.com
 * "Gigalocal":http://www.gigalocal.de
 * "Gignal":http://gignal.com
 * "Gignal":http://www.gignal.com
