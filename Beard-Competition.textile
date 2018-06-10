@@ -117,6 +117,7 @@ h2. Other companies & websites that use Mustache.js
 * "thedatabank, gbc.":https://www.thedatabank.com/
 * "Touch Metric":http://touchmetric.com/
 * "Tourist Eye":http://www.touristeye.com
+* "Trade Arcade":https://www.trade-arcade.com
 * "Treehouse":http://teamtreehouse.com
 * "TruTac":http://www.trutac.co.uk
 * "Unicodinator":http://unicodinator.com
