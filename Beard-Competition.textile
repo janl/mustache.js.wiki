@@ -57,6 +57,7 @@ h2. Other companies & websites that use Mustache.js
 * "Homedepot":http://homedepot.com
 * "Homlean":http://honglin.me
 * "Instapartments":http://www.instapartments-sample.com
+* "Invision Community":https://invisioncommunity.com
 * "Jay Godara":https://jgodara.github.io
 * "Jitbit":https://www.jitbit.com/
 * "Kalood":http://kalood.com
