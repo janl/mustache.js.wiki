@@ -5,6 +5,7 @@ h2. Engineering posts about companies that use Mustache.js
 * "Ebay/PayPal":https://www.paypal-engineering.com/2014/01/28/dust-is-eloquent-the-logic-wars/
 
 h2. Other companies & websites that use Mustache.js
+* "Amalgama":https://amalgama.co/
 * "TransferWise":https://transferwise.com/
 * "Casualino":http://casualino.com/
 * "3voor12":http://www.3voor12.vpro.nl
