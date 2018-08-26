@@ -157,3 +157,4 @@ h2. Other companies & websites that use Mustache.js
 * "Stronium":https://www.stronium.com/
 * "IRISnet":http://www.irisnet.brussels/
 * "Elyios":https://elyios.com
+* "iming":https://www.iming.info/
