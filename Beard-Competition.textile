@@ -15,6 +15,7 @@ h2. Other companies & websites that use Mustache.js
 * "appacitive":http://www.appacitive.com
 * "Are you man enough?":http://www.philintheblanks.com/comics/manenough.html
 * "Around The World":http://aroundtheworldgame.com/
+* "athenahealth":https://www.athenahealth.com
 * "Atheni":http://www.atheni.com
 * "BarackObama.com":http://www.barackobama.com
 * "BBC iPlayer":http://www.bbc.co.uk/iplayer
