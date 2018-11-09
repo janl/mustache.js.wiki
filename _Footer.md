@@ -1,1 +1,0 @@
-<li><a href="http://www.restaurantpal.co.za/" target="_blank">Restaurant Pal </a></li>
