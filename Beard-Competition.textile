@@ -41,6 +41,7 @@ h2. Other companies & websites that use Mustache.js
 * "decide.com":http://decide.com
 * "Delicious China":http://mei.fm
 * "Deutsche Telekom":http://www.telekom.de/
+* "docsify-mustache plugin":https://docsify-mustache.github.io/
 * "Doodle":http://www.doodle.com
 * "eBay, Inc.":http://www.ebay.com
 * "eBinder":https://ebinder.dk
