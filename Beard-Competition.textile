@@ -164,3 +164,5 @@ h2. Other companies & websites that use Mustache.js
 * "RocketCloud":https://gorocketcloud.com/
 * "Secutix":https://secutix.com/
 * "CCST":http://www.ccst.inpe.br/
+* "VSCP":https://www.vscp.org/
+* "Grodans Paradis AB":http://www.grodansparadis.com/
