@@ -70,6 +70,7 @@ h2. Other companies & websites that use Mustache.js
 * "Kujo Yardwear":https://www.kujoyardwear.com
 * "Kuwanda":https://www.kuwanda.com
 * "kWIQly":http://kwiqly.com
+* "LaserAway":https://laseraway.com
 * "LeadSift":http://leadsift.com
 * "LocalEdge":http://www.localedge.com
 * "LoOp":http://www.loop.pk
