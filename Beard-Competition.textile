@@ -167,3 +167,4 @@ h2. Other companies & websites that use Mustache.js
 * "CCST":http://www.ccst.inpe.br/
 * "VSCP":https://www.vscp.org/
 * "Grodans Paradis AB":http://www.grodansparadis.com/
+* "Rentomojo":https://rentomojo.com/
