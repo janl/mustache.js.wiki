@@ -168,3 +168,4 @@ h2. Other companies & websites that use Mustache.js
 * "VSCP":https://www.vscp.org/
 * "Grodans Paradis AB":http://www.grodansparadis.com/
 * "Rentomojo":https://rentomojo.com/
+* "Januar Designbüro":https://www.januar.ch/
