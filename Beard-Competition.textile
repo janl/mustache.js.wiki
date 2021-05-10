@@ -169,3 +169,4 @@ h2. Other companies & websites that use Mustache.js
 * "Grodans Paradis AB":http://www.grodansparadis.com/
 * "Rentomojo":https://rentomojo.com/
 * "Januar Designbüro":https://www.januar.ch/
+* "1Auth":https://auth.onedot.cf/
