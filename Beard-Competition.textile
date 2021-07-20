@@ -92,6 +92,7 @@ h2. Other companies & websites that use Mustache.js
 * "Onthehouse":http://onthehouse.com.au 
 * "Oracle":http://www.oracle.com/
 * "Oversun Scalaxy":http://scalaxy.ru
+* "Phoide":https://phoide.com
 * "Pickatron":http://pickatron.com
 * "PicsCliq":http://www.picscliq.com/events?slug=eileenandmark
 * "pinkyurl":http://www.pinkyurl.com/
